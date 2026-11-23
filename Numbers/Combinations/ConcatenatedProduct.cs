@@ -1,8 +1,8 @@
 ﻿namespace Numbers.Combinations;
 
-public static class NumberChains
+public static class ConcatenatedProduct
 {
-    public static long Chain(List<long> longs)
+    public static long Concatenate(List<long> longs)
     {
         var result = 0L;
 

@@ -4,16 +4,16 @@ using Numbers.Combinations;
 namespace Numbers.Tests.Combinations;
 
 [TestFixture]
-public class NumberChainsTests
+public class ConcatenatedProductTests
 {
 
     [Test]
     [TestCase(1)]
     [TestCase(2)]
     [TestCase(10)]
-    public void Chain_SingleElement_ShouldReturnSingleElement(int element)
+    public void Concatenate_SingleElement_ShouldReturnSingleElement(int element)
     {
-        var result = NumberChains.Chain([element]);
+        var result = ConcatenatedProduct.Concatenate([element]);
         
         result.Should().Be(element);
     }
@@ -24,7 +24,7 @@ public class NumberChainsTests
     [TestCase(123, 1,23)]
     public void Chain_MultipleElements_ShouldReturnChainedResult(long expected, params long[] elements)
     {
-        var result = NumberChains.Chain(elements.ToList());
+        var result = ConcatenatedProduct.Concatenate(elements.ToList());
         
         result.Should().Be(expected);
     }
