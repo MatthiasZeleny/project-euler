@@ -3,7 +3,7 @@
 public static class PandigitalExtensions
 {
     private const long SmallestPandigitalNumber = 123456789L;
-    private const long LargestPandigitalNumber = 987654321L;
+    public const long LargestPandigitalNumber = 987654321L;
 
     public static bool IsPandigital(this long number)
     {

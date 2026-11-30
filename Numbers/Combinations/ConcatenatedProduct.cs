@@ -2,7 +2,7 @@
 
 public static class ConcatenatedProduct
 {
-    public static long Concatenate(List<long> longs)
+    public static long Concatenate(IEnumerable<long> longs)
     {
         var result = 0L;
 
